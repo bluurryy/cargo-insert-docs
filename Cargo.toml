@@ -40,22 +40,22 @@ expect-test = { version = "1.5.1", default-features = false }
 fancy-regex = { version = "0.19.2", default-features = false, features = ["std"] }
 gix = { version = "0.87.1", default-features = false }
 indexmap = { version = "2.14.2", default-features = false, features = ["std"] }
-indoc = { version = "2.0.7", default-features = false }
+indoc = { version = "2.0.8", default-features = false }
 macro_rules_attribute = { version = "0.2.3", default-features = false }
 markdown = "1.0.0"
 mimalloc = { version = "0.1.52", default-features = false }
 percent-encoding = { version = "2.3.2", default-features = false, features = ["std"] }
 proc-macro2 = { version = "1.0.107", default-features = false }
 rangemap = { version = "1.8.0", default-features = false, features = ["const_fn"] }
-relative-path = { version = "2.0.1", default-features = false, features = ["alloc", "std"] }
+relative-path = { version = "2.0.3", default-features = false, features = ["alloc", "std"] }
 rustdoc-types = { version = "0.61.0", default-features = false }
 serde = { version = "1.0.229", default-features = false, features = ["std"] }
-serde_json = { version = "1.0.151", default-features = false, features = ["std"] }
-similar = "3.2.0"
-syn = { version = "3.0.6", default-features = false }
+serde_json = { version = "1.0.154", default-features = false, features = ["std"] }
+similar = "3.2.1"
+syn = { version = "3.0.9", default-features = false }
 tl = "0.7.8"
-toml = { version = "1.1.6", default-features = false, features = ["display", "parse", "serde", "std"] }
-toml_edit = { version = "0.25.15", default-features = false, features = ["parse"] }
+toml = { version = "1.1.8", default-features = false, features = ["display", "parse", "serde", "std"] }
+toml_edit = { version = "0.25.17", default-features = false, features = ["parse"] }
 tracing = { version = "0.1.44", default-features = false, features = ["std"] }
 tracing-error = { version = "0.2.1", default-features = false }
 tracing-subscriber = { version = "0.3.23", default-features = false, features = ["ansi", "fmt", "smallvec", "std"] }

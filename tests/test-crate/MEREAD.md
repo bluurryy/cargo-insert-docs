@@ -224,7 +224,7 @@ Test if ignoring lines work in a listed code block.
 [`fast_glob::glob_match`]: https://docs.rs/fast-glob/1.1.2/fast_glob/fn.glob_match.html
 [`fn@overloaded_name`]: https://docs.rs/test-crate/0.0.0/test_crate/fn.overloaded_name.html
 [`i32`]: https://doc.rust-lang.org/std/primitive.i32.html
-[`indoc::indoc!`]: https://docs.rs/indoc/2.0.7/indoc/macro.indoc.html
+[`indoc::indoc!`]: https://docs.rs/indoc/2.0.8/indoc/macro.indoc.html
 [`macro@overloaded_name`]: https://docs.rs/test-crate/0.0.0/test_crate/macro.overloaded_name.html
 [`macro@std::vec`]: https://doc.rust-lang.org/alloc/macro.vec.html
 [`mod@overloaded_name`]: https://docs.rs/test-crate/0.0.0/test_crate/overloaded_name/index.html
