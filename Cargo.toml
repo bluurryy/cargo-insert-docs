@@ -37,7 +37,7 @@ clap-cargo = { version = "0.19.0", default-features = false, features = ["clap"]
 color-eyre = { version = "0.6.5", default-features = false, features = ["capture-spantrace", "track-caller"] }
 document-features = "0.2.12"  # explicitly errors if `default-features = false`
 expect-test = { version = "1.5.1", default-features = false }
-fancy-regex = { version = "0.19.2", default-features = false, features = ["std"] }
+fancy-regex = { version = "0.20.0", default-features = false, features = ["std"] }
 gix = { version = "0.87.1", default-features = false }
 indexmap = { version = "2.14.2", default-features = false, features = ["std"] }
 indoc = { version = "2.0.8", default-features = false }
