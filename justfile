@@ -8,6 +8,11 @@ pre-release:
     just update-cli-md
     cargo +nightly test -p test-crate
 
+install-toolchain:
+    rustup target add wasm32-unknown-unknown
+    rustup +nightly-2026-12-14 target add wasm32-unknown-unknown
+    rustup +nightly-2026-12-14 component add rust-src
+
 update:
     just update-cli-md
     just update-expect

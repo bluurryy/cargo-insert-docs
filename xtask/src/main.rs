@@ -314,7 +314,7 @@ fn main() -> Result {
 
 fn test_crate_html_docs() -> Result<String> {
     let stdout = cmd!(
-        "cargo +nightly-2026-11-02 doc -p test-crate --lib --message-format=json-render-diagnostics"
+        "cargo +nightly-2026-12-14 doc -p test-crate --lib --message-format=json-render-diagnostics"
     )
     .stdout()?;
 
