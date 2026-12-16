@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <!-- next-header -->
 ## [Unreleased]
 
+## [1.16.0] - 2026-12-16
+
 ### Changed
 
 - Update default nightly toolchain to `nightly-2026-12-14`
@@ -428,7 +430,8 @@ _This release does not make any breaking changes. The version is bumped to `1.0.
 ## [0.1.0] - 2025-07-09
 
 <!-- next-url -->
-[Unreleased]: https://github.com/bluurryy/cargo-insert-docs/compare/v1.15.0...HEAD
+[Unreleased]: https://github.com/bluurryy/cargo-insert-docs/compare/v1.16.0...HEAD
+[1.16.0]: https://github.com/bluurryy/cargo-insert-docs/releases/tag/v1.16.0
 [1.15.0]: https://github.com/bluurryy/cargo-insert-docs/releases/tag/v1.15.0
 [1.14.0]: https://github.com/bluurryy/cargo-insert-docs/releases/tag/v1.14.0
 [1.13.0]: https://github.com/bluurryy/cargo-insert-docs/releases/tag/v1.13.0
