@@ -20,7 +20,7 @@ update-cli-md:
     | str replace --regex '(?<=```console\n)[\s\S]*?(?=```)' ("$ cargo insert-docs -h\n\n" ++ $s ++ "\n") 
     | save -f docs/cli.md
 
-update-expect args:
+update-expect *args:
     cargo run -- -p test-crate
     UPDATE_EXPECT=1 cargo xtask {{ args }}
 
